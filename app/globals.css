@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Leafletのz-indexをヘッダーより下に設定 */
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 400;
+}
